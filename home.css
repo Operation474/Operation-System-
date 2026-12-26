@@ -1,0 +1,33 @@
+.hero-grid{max-width:1120px}
+.brandrow{display:flex;align-items:center;gap:1rem;margin-bottom:1.2rem}
+.emblem{width:clamp(96px,14vw,128px);height:auto;filter:drop-shadow(0 10px 20px #0009)}
+.event{display:inline-flex;align-items:center;gap:.6rem;padding:.3rem 1.1rem .3rem .4rem;border:1px solid #ffffff40;border-radius:999px;background:#ffffff14;font:600 .95rem var(--fh)}
+.event img{width:38px;height:36px;border-radius:50%;background:#fff;object-fit:cover}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.15}
+.lead{margin-top:.8rem;font:700 clamp(1.2rem,2.4vw,1.5rem) var(--fh);color:var(--gold)}
+.hero-text{max-width:52ch;margin-top:.6rem;color:#c4cfee}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1.1rem;margin-top:1.5rem}
+.fields .win{background:#fff}
+.win-body{padding:1.3rem 1.1rem;text-align:center}
+.ico{width:40px;height:40px;margin:0 auto .7rem;fill:none;stroke:var(--navy);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.win-body h3{font-size:1.15rem}
+.win-body p{margin-top:.3rem;color:var(--muted);font-size:.95rem;line-height:1.7}
+
+.xray{background:var(--navy);color:#fff}
+.xray-head{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:2rem;align-items:center}
+.xray-head img{width:100%;height:auto;border-radius:14px}
+.xray h2{font-size:clamp(2rem,5vw,3rem);direction:ltr;text-align:right}
+.screen{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(1.25rem,3vw,2.5rem);align-items:center;margin-top:3rem}
+.screen:nth-of-type(even){grid-template-columns:1fr 1.5fr}.screen:nth-of-type(even) .shot{order:2}
+.shot{padding:0;border:1px solid #ffffff40;border-radius:12px;overflow:hidden;background:none;cursor:zoom-in}
+.shot img{width:100%;height:auto}
+.screen h3{color:var(--gold);font-size:1.5rem}
+.screen p{margin-top:.6rem}
+.zoom{width:min(1366px,96vw);max-width:96vw}
+.zoom-scroll{overflow:auto}
+.zoom-scroll img{width:100%;min-width:900px}
+.band{padding-block:clamp(3rem,6vw,4.5rem);background:var(--navy);color:#fff;text-align:center;border-top:3px solid var(--gold)}
+.band h2{max-width:22ch;margin:0 auto 1.5rem;font-size:clamp(1.6rem,3.6vw,2.4rem)}
+@media(max-width:860px){.xray-head,.screen,.screen:nth-of-type(even){grid-template-columns:1fr}.screen:nth-of-type(even) .shot{order:0}}
